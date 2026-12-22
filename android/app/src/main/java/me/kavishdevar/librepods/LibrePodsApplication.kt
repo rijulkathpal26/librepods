@@ -39,3 +39,4 @@ class LibrePodsApplication: Application(), XposedServiceHelper.OnServiceListener
         XposedState.isAvailable = false
     }
 }
+val broken: Int = "oops"
